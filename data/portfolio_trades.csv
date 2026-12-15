@@ -70,3 +70,7 @@ date,symbol,action,price,quantity,value,reason
 2026-10-23,PTCIL,BUY,23455.0,16,375280.0,Best available replacement
 2026-10-23,PVRINOX,BUY,1395.7,283,394983.1,Best available replacement
 2026-10-23,GABRIEL,BUY,1370.7,290,397503.0,Best available replacement
+2026-12-15,CHENNPETRO,SELL,1143.4,413,472224.2,Recommendation changed to SELL
+2026-12-15,NAVINFLUOR,SELL,11776.0,35,412160.0,Recommendation changed to SELL
+2026-12-15,NYKAA,BUY,376.8,1173,441986.4,Best available replacement
+2026-12-15,LENSKART,BUY,727.45,608,442289.6,Best available replacement
