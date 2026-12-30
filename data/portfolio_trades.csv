@@ -74,3 +74,5 @@ date,symbol,action,price,quantity,value,reason
 2026-12-15,NAVINFLUOR,SELL,11776.0,35,412160.0,Recommendation changed to SELL
 2026-12-15,NYKAA,BUY,376.8,1173,441986.4,Best available replacement
 2026-12-15,LENSKART,BUY,727.45,608,442289.6,Best available replacement
+2026-12-30,APARINDS,SELL,13947.0,39,543933.0,Recommendation changed to SELL
+2026-12-30,WELCORP,BUY,2379.8,222,528315.6,Best available replacement
